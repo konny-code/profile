@@ -1,0 +1,75 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;500;700");
+
+body{
+  background-color: #463f3a;
+  font-family: 'Open Sans', sans-serif;
+  color:  #403034;
+  font-size: 16px;
+  line-height: normal;
+}
+
+h1,h2{
+  font-family: 'Open Sans', sans-serif;
+  color: #403034;
+  font-size: 20px;
+  line-height: normal;
+}
+
+h2{
+  font-size: 18px
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  color: blue;
+  opacity: 0.5;
+}
+
+.container {
+  width: 600px;
+  margin: 0 auto;
+}
+
+.card{
+  background:#EDDDD4;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.01);
+  margin: 20px;
+  text-align: center;
+}
+
+.img-circle{
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.inline-list{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.inline-list li{
+  display:inline;
+  margin-right:10px
+}
+
+@media (max-width: 560px){
+  .container{
+    width: 300px
+  }
+}
+
+
+
+
+/* Pick a nice background-color, font-family, color, font-size and line-height for the <body>.
+Setting these font rules at the body-level will apply them on all basic text tags (<p>, <li>, etc.). */
